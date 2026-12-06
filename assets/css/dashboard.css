@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f1f4;
+    color: #2d142c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: #2d142c;
+    color: #ffffff;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar img {
+    height: 50px;
+    border-radius: 8px;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 18px;
+    color: #e5c158;
+}
+
+.welcome-text {
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.logout-btn {
+    background: #f4aeba;
+    color: #2d142c;
+    text-decoration: none;
+    padding: 7px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.logout-btn:hover {
+    opacity: 0.9;
+}
+
+.dashboard-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.nav-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    text-decoration: none;
+    color: #2d142c;
+    box-shadow: 0 6px 20px rgba(45, 20, 44, 0.08);
+    border-top: 6px solid #2d142c;
+    transition: box-shadow 0.25s, border-color 0.25s, -webkit-transform 0.25s;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s, -webkit-transform 0.25s;
+}
+
+.nav-card:hover {
+    -webkit-transform: translateY(-6px);
+            transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(45, 20, 44, 0.15);
+    border-top-color: #e5c158;
+}
+
+.card-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #2d142c;
+    color: #e5c158;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+}
+
+.nav-card h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: #2d142c;
+}
+
+.nav-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 15px;
+        text-align: center;
+    }
+
+    .navbar .brand {
+        justify-content: center;
+    }
+
+    .navbar img {
+        height: 40px;
+    }
+
+    .navbar h1 {
+        font-size: 16px;
+    }
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .welcome-text {
+        margin-left: 0;
+        font-size: 13px;
+    }
+
+    .logout-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .dashboard-container {
+        padding: 20px 12px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .nav-card {
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .card-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+        margin-bottom: 14px;
+    }
+
+    .nav-card h2 {
+        font-size: 18px;
+    }
+
+    .nav-card p {
+        font-size: 13px;
+    }
+}
